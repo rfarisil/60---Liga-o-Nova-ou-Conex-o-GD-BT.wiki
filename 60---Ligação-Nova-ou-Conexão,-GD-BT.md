@@ -46,6 +46,86 @@
 
 *Posteriormente iremos validar a atividade econômica no endpoint (/api/criarprojeto/consultaratividadeeconomica)*
 
+![image](https://user-images.githubusercontent.com/124386955/225090103-e0f33c77-9a2f-4f19-83b3-8b801670aecd.png)
+
+*E na sequência sua natureza jurídica no endpoint (/api/criarprojeto/consultarnaturezajuridica)*
+
+![image](https://user-images.githubusercontent.com/124386955/225090197-01090108-d348-4063-948f-74d8003918e4.png)
+
+
+*Posteriormente iremos verificar o cep no endpoint (api/internal/getendereco/{cep})*
+
+
+![image](https://user-images.githubusercontent.com/124386955/225090283-e6304645-42ae-4007-b436-dc65dbfc5ad6.png)
+
+
+## 1.9 Informar a Categoria Existente
+
+*Caso existir a Categoria Cadastrada (Escolher entre Ligação Nova ou Conexão) não há necessidade de fazer o preenchimento manual da Categoria Existente.  
+Caso não existir a Categoria Cadastrada, habilitar a tabela abaixo para que o projetista informe a Categoria Existente. Informações adicionadas ao json do validar projeto*
+
+
+## 1.10 Informar Dados de Geração
+
+
+*Será informado os dados de geração ao json do validar projeto*
+
+## 1.11 Calcular Categoria da Potência do Gerador
+
+*Caso seja Análise Prévia de Projeto, utilizaremos o campo Potência Instalada do Gerador (Informar Dados de Carga) para realizar o cálculo da Categoria da Potência do Gerador.  Informações adicionadas ao json do validar projeto*
+
+## 1.12 Calcular Carga Projetada ou Utilizar a Categoria Existente
+
+*Será calculado a carga projetada e adicionado ao json do validar projeto*
+
+## 1.13 Calcular Categoria Resultante e Informar a Categoria Selecionada
+ 
+*Conforme regras acima, iremos comparar a Categoria da Potência do Gerador com a Categoria da Carga Projetada ou a Categoria Existente. A maior categoria entre as duas será a Categoria Resultante.*
+
+## 1.14 Informar Dados das Beneficiárias
+ 
+*Nesta etapa do fluxo iremos transformar o ANEXO G em campos estruturados.*
+
+## 1.15 Confirmar Envio do Pedido
+
+*Nesse momento será apresentado a tela para confirmação do pedido que irá realizar posts nos endpoints: (/api/criarProjeto/validarprojeto)*
+
+![image](https://user-images.githubusercontent.com/124386955/225091999-1b3aed36-8410-432b-8440-5fc84fc830b2.png)
+
+*Depois iremos bater no endpoint (/api/criarprojeto)*
+
+![image](https://user-images.githubusercontent.com/124386955/225092053-74d8246c-47e9-4527-a925-1a31c49e66d4.png)
+
+
+## 1.16 Anexar Arquivos
+
+*Nesta etapa devemos anexar os arquivos (/api/arquivos/salvararquivo) solicitados na EF, conforme os prints*
+
+
+![image](https://user-images.githubusercontent.com/124386955/225092277-bbc55bcf-7412-4e3d-a5e1-fe986e50ae3d.png)
+
+![image](https://user-images.githubusercontent.com/124386955/225092298-1cc89244-26e2-4c12-b80f-e53009319d73.png)
+
+![image](https://user-images.githubusercontent.com/124386955/225092326-4760c166-2b0a-4a5a-8b94-8b6846057892.png)
+
+![image](https://user-images.githubusercontent.com/124386955/225092352-1ead0e2e-a83e-4dcb-a4a5-87b7e47ca6d4.png)
+
+![image](https://user-images.githubusercontent.com/124386955/225092387-ffd585c1-60d3-4a89-b33e-2db64bfaa754.png)
+
+![image](https://user-images.githubusercontent.com/124386955/225092427-435bd553-6206-47b4-8ea4-ad83363f3a99.png)
+
+*Após os anexos serem adicionados, devemos finalizar o projeto no endpoint (/api/finalizarprojeto?codigoProjeto={codigoProjeto})*
+
+
+########### FALTA PRINT ################
+
+
+
+
+
+
+
+
 
 
 

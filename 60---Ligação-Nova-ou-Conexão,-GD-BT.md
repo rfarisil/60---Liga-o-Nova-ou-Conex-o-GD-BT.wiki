@@ -96,6 +96,130 @@ Caso não existir a Categoria Cadastrada, habilitar a tabela abaixo para que o p
 
 ![image](https://user-images.githubusercontent.com/124386955/225092053-74d8246c-47e9-4527-a925-1a31c49e66d4.png)
 
+### Clique para Expandir Lista JSON
+<details><summary>Expandir</summary>
+<p>
+
+
+```
+{
+  "cd_Classificacao": 60,
+  "cd_Classe": 1,
+  "id_Subclasse": 1,
+  "id_Finalidade_Uso": 1, 
+  "dt_Ligacao_Prevista": "2023-12-31",  
+  "vl_Potencia_Gerador": 25,  
+  "ds_Titulo": "TESTE PROJETO 60",
+  "vl_carga_total_projetada": 35,
+  "email_Profissional_Responsavel": "teste@teste.com",
+  "enderecoInstalacao": {
+    "cd_Segmento": 5,
+    "cd_Logradouro": 2020831,
+    "cd_Bairro": 145521,
+    "cd_Municipio": 3520509,
+    "nr_Cep": "13348380",
+    "nm_Logradouro": "R ANTONIO CANTELLI",
+    "nm_Bairro": "JD MORADA DO SOL",
+    "nr_Imovel": "616",
+    "cd_Tipo_complemento": "BL",
+    "cd_Tipo_complemento_2": "AP",
+    "ds_Complemento": "A",
+    "ds_Complemento_2": "210",
+    "ds_Referencia": "Em frente ao posto de gasolina",
+    "ds_Localizacao": "URBANA"  },
+  "cliente": {
+    "tipoPessoa": 1,
+    "razaoSocial": "ILIARIOS S",
+    "nomeFantasia": "",
+    "dataInicioAtividadeEconomica": "11/06/2007",
+    "cnpj": "08891158000100",
+    "telefone": "string",
+    "celular": "(19)99140-0808",
+    "email": "karina.barrufi@pdg.com.br",
+    "codigoNaturezaJuridica": "213-5",
+    "IdFinalidadeUso": 280  },
+  "enderecoCliente": {
+    "cd_Segmento": 5,
+    "cd_Logradouro": 2020831,
+    "cd_Bairro": 145521,
+    "cd_Municipio": 3520509,
+    "nr_Cep": "13348380",
+    "nm_Logradouro": "R ANTONIO CANTELLI",
+    "nm_Bairro": "JD MORADA DO SOL",
+    "nr_Imovel": "600",
+    "cd_Tipo_complemento": "BL",
+    "cd_Tipo_complemento_2": "AP",
+    "ds_Complemento": "B",
+    "ds_Complemento_2": "200",
+    "ds_Referencia": "Em frente ao posto de gasolina",
+    "ds_Localizacao": "URBANA"  },  
+  "enderecoCorrespondencia": {
+    "eIgualEnderecoInstalacao": true  },
+  "formularioAnexoF": {
+    "nm_Usina": "Usina Itaipú",
+    "outorga_Registro": true,
+    "ceg": "abcde",
+    "nr_Ato_Outorga_Registro": "4756374865",
+    "Ano_Ato_Outorga_Registro": "2022",
+    "fontesGeracao": [
+      {
+        "cd_Fonte_Geradora": 2,
+        "dt_Imp_Un_Geradora": "2021-06-01",
+        "area_Ocupada_Arranjo": 12,
+        "modulos": [
+          {
+            "qtd_Total": 1,
+            "fabricante": "Weg",
+            "modelo": "fgt-32345",
+            "potencia_Pico": 10          }
+        ],
+        "inversores": [
+          {
+            "qtd_Total": 1,
+            "fabricante": "Seg",
+            "modelo": "54645-faadf",
+            "potencia_Nominal": 20          }
+        ],
+        "Potencia_Pico_Total_Modulos": 10,
+        "Potencia_Total_Inversores": 20,
+        "Potencia_Nominal_Geracao": 10      }
+    ]
+  },
+  "contatoComercial": {
+    "nome": "ANDRÉ",
+    "sobrenome": "MUNIZ",
+    "email": "andremuniz@gmail.com",
+    "cpf": "210.497.288-40",
+    "telefone": "(19) 3945-3652",
+    "celular": "(19) 99352-4367"  },
+  "projetoInformacoesAdicionais": {
+    "latitude": "-22.85692",
+    "longitude": "-47.04598",
+    "Nr_Uc_Medidor_Vizinho": "140",
+    "cd_Fonte_Geradora": "01",
+    "cd_Sistema_Compensacao": "01",     
+    "nr_Atividade_Analise_Previa": "109876354",
+    "fg_Ligacao": true,
+    "fg_conexao":false,
+    "fg_Mudanca_Posicao_Ponto_Entrega": true,
+    "fg_Extensao_Complementacao_Rede_Distribuicao": true,
+    "inscricaoEstadual": "445068647110",
+    "fg_Autoriza_Entrega_Documento_Custo_Obra": true,
+    "Cd_Categoria_Existente": 1,
+    "Cd_Categoria_Cadastrada": 1,
+    "Cd_Categoria_Escolhida": 1  },
+    "instalacaoSap": {
+        "tensaoFornecimento": "380"    
+	}
+}
+
+```
+
+</p>
+</details>
+
+
+
 
 ## 1.16 Anexar Arquivos
 
